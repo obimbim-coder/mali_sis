@@ -2,8 +2,8 @@
 include "koneksi.php";
 
 $cari = isset($_GET['cari']) ? mysqli_real_escape_string($koneksi, $_GET['cari']) : "";
-$sql  = "SELECT * FROM siswa WHERE nama LIKE '%$cari%' ORDER BY id DESC";
-$data = mysqli_query($koneksi, $sql);
+$sql  = "SELECT * FROM siswa_tb WHERE nama LIKE '%$cari%' ORDER BY id DESC";
+$data = mysqli_query($koneksi, $sql); 
 ?>
 <!DOCTYPE html>
 <html lang="id">
